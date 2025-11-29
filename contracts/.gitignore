@@ -1,0 +1,11 @@
+node_modules
+artifacts
+cache
+coverage
+coverage.json
+types
+dist
+.env
+fhevmTemp
+deployments
+
